@@ -308,6 +308,24 @@ Automated test results:
 The application reproduced the saved independent test
 predictions.
 
+### E14 — Post-hoc Error Analysis
+
+Objective:
+Investigate the failure cases of the final selected model.
+
+Observed results:
+- False negatives: 23
+- False positives: 91
+- False negatives near the threshold: 3
+- False positives near the threshold: 14
+
+Conclusion:
+Many classification errors occurred away from the
+decision threshold. Missing values alone could not
+explain the observed failures.
+
+The selected model and threshold remained unchanged.
+
 ## 3. Engineering Limitations
 
 - Historical Polish company data may not generalize to

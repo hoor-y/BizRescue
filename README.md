@@ -211,7 +211,8 @@ src/01_inspect_data.py
 and ending with:
 
 ```text
-src/15_application_tests.py
+src/16_error_analysis.py
+The final error analysis is performed after independent test evaluation, without modifying the selected model or decision threshold.
 ```
 
 The original dataset and experimental results

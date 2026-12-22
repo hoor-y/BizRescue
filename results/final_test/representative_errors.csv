@@ -1,0 +1,5 @@
+Case,Test_Row,Actual_Class,Risk_Score,Prediction_0.50,Selected_Prediction,Error_Type,Missing_Features,Within_0.03_of_Threshold,Attr1,Attr2,Attr4,Attr23
+Most extreme score,856,1,0.0019165284971123379,0,0,False Negative,2,False,0.24735,0.091413,10.785,0.14848
+Closest to threshold,251,1,0.15908606029277234,0,0,False Negative,1,True,0.020157,0.7657,1.1557,0.009563
+Most extreme score,210,0,0.83,1,1,False Positive,1,False,-0.38238,1.2723,0.29258,-0.30927
+Closest to threshold,659,0,0.18,0,1,False Positive,0,True,-0.11531,0.92687,1.1635,-0.082977
