@@ -147,30 +147,13 @@ python -m pip install -r requirements.txt
 
 ## Model Artifacts
 
-Serialized model files are excluded from Git tracking.
+The trained models are included in the models directory.
+The selected Random Forest model is available at:
 
-The final submission should include the trained
-Random Forest model:
-
-```text
 models/random_forest_tuned.joblib
-```
 
-If the trained model is unavailable, regenerate
-the tuned models using the training dataset:
-
-```powershell
-python src/11_hyperparameter_tuning.py
-```
-
-The selected model configuration is stored in:
-
-```text
-results/threshold/selected_model.json
-```
-
-Model selection and the decision threshold must
-remain fixed during final evaluation.
+The application can run directly after installing the
+required dependencies, without retraining the model.
 
 ## Running the Application
 
