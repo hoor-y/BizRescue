@@ -1,0 +1,65 @@
+Feature,Category,Name,Formula
+Attr1,Profitability,Net return on assets,NP / TA
+Attr2,Leverage,Liabilities to assets,TL / TA
+Attr3,Liquidity,Working capital to assets,WC / TA
+Attr4,Liquidity,Current ratio,CA / STL
+Attr5,Liquidity,Operating liquidity coverage,365 * (Cash + STS + AR - STL) / (OPEX - DEP)
+Attr6,Profitability,Retained earnings ratio,RE / TA
+Attr7,Profitability,EBIT return on assets,EBIT / TA
+Attr8,Leverage,Book equity coverage of liabilities,BE / TL
+Attr9,Efficiency,Asset turnover,S / TA
+Attr10,Capital Structure,Equity ratio,E / TA
+Attr11,Profitability,Adjusted gross profitability,(GP + EI + FE) / TA
+Attr12,Profitability,Gross profit coverage of short-term debt,GP / STL
+Attr13,Profitability,Depreciation-adjusted gross margin,(GP + DEP) / S
+Attr14,Profitability,Interest-adjusted asset return,(GP + INT) / TA
+Attr15,Leverage,Liability coverage in days,365 * TL / (GP + DEP)
+Attr16,Leverage,Depreciation-adjusted profit to liabilities,(GP + DEP) / TL
+Attr17,Leverage,Asset coverage of liabilities,TA / TL
+Attr18,Profitability,Gross return on assets,GP / TA
+Attr19,Profitability,Gross profit margin,GP / S
+Attr20,Efficiency,Inventory days relative to sales,365 * INV / S
+Attr21,Size and Growth,Sales growth factor,S(n) / S(n-1)
+Attr22,Profitability,Operating return on assets,OP / TA
+Attr23,Profitability,Net profit margin,NP / S
+Attr24,Profitability,Three-year gross profit ratio,GP3 / TA
+Attr25,Capital Structure,Equity excluding share capital to assets,(E - SC) / TA
+Attr26,Leverage,Adjusted net profit coverage of liabilities,(NP + DEP) / TL
+Attr27,Profitability,Operating profit coverage of financial expenses,OP / FE
+Attr28,Liquidity,Working capital to fixed assets,WC / FA
+Attr29,Size and Growth,Logarithmic company size,log(TA)
+Attr30,Leverage,Net liabilities relative to sales,(TL - Cash) / S
+Attr31,Profitability,Interest-adjusted profit margin,(GP + INT) / S
+Attr32,Efficiency,Current liability days,365 * CL / COGS
+Attr33,Leverage,Operating expenses to short-term liabilities,OPEX / STL
+Attr34,Leverage,Operating expenses to total liabilities,OPEX / TL
+Attr35,Profitability,Return on assets from sales profit,SP / TA
+Attr36,Efficiency,Total sales turnover,TS / TA
+Attr37,Liquidity,Inventory-adjusted assets to long-term liabilities,(CA - INV) / LTL
+Attr38,Capital Structure,Permanent capital ratio,CC / TA
+Attr39,Profitability,Sales profit margin,SP / S
+Attr40,Liquidity,Cash-like asset coverage,(CA - INV - AR) / STL
+Attr41,Leverage,Operating earnings coverage period,TL / ((OP + DEP) * (12 / 365))
+Attr42,Profitability,Operating profit margin,OP / S
+Attr43,Efficiency,Combined receivables and inventory days,RD + ID
+Attr44,Efficiency,Receivables collection days,365 * AR / S
+Attr45,Profitability,Net return on inventory,NP / INV
+Attr46,Liquidity,Quick ratio,(CA - INV) / STL
+Attr47,Efficiency,Inventory days relative to cost of sales,365 * INV / COGS
+Attr48,Profitability,Source-defined EBITDA asset ratio,(OP - DEP) / TA
+Attr49,Profitability,Source-defined EBITDA sales ratio,(OP - DEP) / S
+Attr50,Liquidity,Current assets coverage of total liabilities,CA / TL
+Attr51,Leverage,Short-term liabilities to assets,STL / TA
+Attr52,Efficiency,Short-term liability days relative to costs,365 * STL / COGS
+Attr53,Capital Structure,Equity coverage of fixed assets,E / FA
+Attr54,Capital Structure,Permanent capital coverage of fixed assets,CC / FA
+Attr55,Liquidity,Working capital amount,WC
+Attr56,Profitability,Sales contribution margin,(S - COGS) / S
+Attr57,Liquidity,Adjusted working capital coverage,(CA - INV - STL) / (S - GP - DEP)
+Attr58,Efficiency,Total cost to sales ratio,TC / TS
+Attr59,Leverage,Long-term debt to equity,LTL / E
+Attr60,Efficiency,Inventory turnover,S / INV
+Attr61,Efficiency,Receivables turnover,S / AR
+Attr62,Efficiency,Short-term liability days relative to sales,365 * STL / S
+Attr63,Leverage,Sales coverage of short-term liabilities,S / STL
+Attr64,Efficiency,Fixed asset turnover,S / FA
